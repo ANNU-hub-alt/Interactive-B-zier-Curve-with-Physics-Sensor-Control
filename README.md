@@ -15,3 +15,6 @@ Interaction:
 - Mouse movements adjust the target position
 - Control points glide smoothly thanks to the physics model
 - Real-time rendering at approximately 60 FPS
+
+Output Video:-
+https://github.com/user-attachments/assets/8a02d932-a0f6-4d79-84c6-ffef396d8465
